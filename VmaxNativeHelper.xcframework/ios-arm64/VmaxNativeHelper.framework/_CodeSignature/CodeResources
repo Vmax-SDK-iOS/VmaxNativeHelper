@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		XZlHVDPEaIBGPbymm+vLj5mdWe0=
+		P0Hl0zIqEiscH0pfESIkHNsGpdc=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		xdDMHO44blIzD/JtqkqmO7WRcpw=
+		FxyXG/+55x+4TsdOqr3uCXyLHMQ=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -38,11 +38,11 @@
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		xdDMHO44blIzD/JtqkqmO7WRcpw=
+		FxyXG/+55x+4TsdOqr3uCXyLHMQ=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		7SETYoBtCq/Cwc1Da+xCxmZ4Yg0=
+		KqrH1gCEOD7VcMIsBV64htZ/3tI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -91,14 +91,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZjaxCYIt9ms9zi+AENDCXUNU9T75UNhOC9hXwt+n5yA=
+			BxoVKkN6z4c6lnMOJf98/Y4j7t98ZdMpLqIhnonpf0U=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			DSORcL/q+rySGmYnahcvXjl6zOoX4U6W+cenIluVvtg=
+			9J0sUw3sqpD/kKkNtv0il7XO9WG1x1mgQdtsnyMw+Fc=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -112,14 +112,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DSORcL/q+rySGmYnahcvXjl6zOoX4U6W+cenIluVvtg=
+			9J0sUw3sqpD/kKkNtv0il7XO9WG1x1mgQdtsnyMw+Fc=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SZVHV4BGNmX/VbYYrrHPygytR6C5jYJLeArYEF2jCR4=
+			t872HZ9sFK89n/FBggQtNloux9u5AbnRyVRIMHxrf2I=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -55,7 +55,7 @@ extension VmaxNativeHelper.VmaxNativeLayout {
   public func getVideoLayout() -> (any Vmax.VmaxLayout)?
   public func setMainImageContentMode() -> UIKit.UIView.ContentMode
 }
-@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class VmaxAdNative : ObjectiveC.NSObject, Vmax.VmaxAd {
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers public class VmaxAdNative : ObjectiveC.NSObject, Vmax.VmaxAd, Vmax.VmaxFlutterAd {
   @objc deinit
   public func prepare(adResponse: Swift.String, delegate: any Vmax.VmaxAdDelegate)
   public func render(container: UIKit.UIView)
@@ -67,6 +67,10 @@ extension VmaxNativeHelper.VmaxNativeLayout {
   public func unmute()
   public func close()
   public func set(layout: any Vmax.VmaxLayout)
+  public func getVmaxLayout() -> (any Vmax.VmaxLayout)?
+  public func setAdIsDisplayedInFlutter(flag: Swift.Bool)
+  public func getAdResponse() -> Swift.String?
+  public func fireAdImpression()
   public func set(adClickBrowser: Vmax.AdClickBrowser)
   public func set(adInfo: Vmax.VmaxAdInfo)
   public func getVmaxAdInfo() -> Vmax.VmaxAdInfo?

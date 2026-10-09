@@ -1648,6 +1648,110 @@
           },
           {
             "kind": "Function",
+            "name": "getVmaxLayout",
+            "printedName": "getVmaxLayout()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any Vmax.VmaxLayout)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VmaxLayout",
+                    "printedName": "any Vmax.VmaxLayout",
+                    "usr": "s:4Vmax0A6LayoutP"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16VmaxNativeHelper0a2AdB0C03getA6Layout0A00aF0_pSgyF",
+            "mangledName": "$s16VmaxNativeHelper0a2AdB0C03getA6Layout0A00aF0_pSgyF",
+            "moduleName": "VmaxNativeHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setAdIsDisplayedInFlutter",
+            "printedName": "setAdIsDisplayedInFlutter(flag:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16VmaxNativeHelper0a2AdB0C03setD20IsDisplayedInFlutter4flagySb_tF",
+            "mangledName": "$s16VmaxNativeHelper0a2AdB0C03setD20IsDisplayedInFlutter4flagySb_tF",
+            "moduleName": "VmaxNativeHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getAdResponse",
+            "printedName": "getAdResponse()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16VmaxNativeHelper0a2AdB0C03getD8ResponseSSSgyF",
+            "mangledName": "$s16VmaxNativeHelper0a2AdB0C03getD8ResponseSSSgyF",
+            "moduleName": "VmaxNativeHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "fireAdImpression",
+            "printedName": "fireAdImpression()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16VmaxNativeHelper0a2AdB0C04fireD10ImpressionyyF",
+            "mangledName": "$s16VmaxNativeHelper0a2AdB0C04fireD10ImpressionyyF",
+            "moduleName": "VmaxNativeHelper",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "set",
             "printedName": "set(adClickBrowser:)",
             "children": [
@@ -2705,6 +2809,13 @@
             "printedName": "VmaxAd",
             "usr": "s:4Vmax0A2AdP",
             "mangledName": "$s4Vmax0A2AdP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "VmaxFlutterAd",
+            "printedName": "VmaxFlutterAd",
+            "usr": "s:4Vmax0A9FlutterAdP",
+            "mangledName": "$s4Vmax0A9FlutterAdP"
           },
           {
             "kind": "Conformance",
@@ -4371,56 +4482,63 @@
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 706,
+      "offset": 721,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 1408,
+      "offset": 1423,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 1448,
+      "offset": 1463,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 1487,
+      "offset": 1502,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 1648,
+      "offset": 1673,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "BooleanLiteral",
-      "offset": 1774,
+      "offset": 1733,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1859,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "StringLiteral",
-      "offset": 2035,
+      "offset": 2120,
       "length": 8,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/admin_vserv\/VservWorkspace\/Vserv_Git\/vmaxng-helper-ios-native\/VmaxNativeHelper\/VmaxNativeHelper\/Source\/VmaxAdNative.swift",
       "kind": "StringLiteral",
-      "offset": 2042,
+      "offset": 2127,
       "length": 10,
       "value": "\"\""
     },

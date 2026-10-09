@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		XLhkPbchlsSXRr2hCCYvsQEgIII=
+		G7SXhE6TtVsf5p6GfHFOPNKzXLA=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		zpFjbXqtuDzX+bKE7A+cCHcXh3k=
+		PHUK5CT/X7JpmKZz6CTW2tRLQnk=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -38,19 +38,19 @@
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		zpFjbXqtuDzX+bKE7A+cCHcXh3k=
+		PHUK5CT/X7JpmKZz6CTW2tRLQnk=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Tl7BQciJrFsLLJ0UskTO1fN9kMc=
+		nn1+zEaM1IcyeZgZUsJ/esZ2TXQ=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		XLhkPbchlsSXRr2hCCYvsQEgIII=
+		G7SXhE6TtVsf5p6GfHFOPNKzXLA=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		koPDey7jwvUy+jg7AT1GnTIgTEk=
+		YuaiI//4nfKzmZ3+cuQ7PZQVLwE=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		koPDey7jwvUy+jg7AT1GnTIgTEk=
+		YuaiI//4nfKzmZ3+cuQ7PZQVLwE=
 		</data>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		T3kPiliufcpgF25M/3rBcEsQPgA=
+		kcUOLD2h4QMnSptUiBlm4/zmNSg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -111,14 +111,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EVJ8EgNHFLKSF0uGQ1zDPH0cXy1X/hskSduZMv7BmME=
+			hjhxeY666q3RQR9RaLjtpFn6POlC1xaEHMH3ec/vI8U=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L1kCmuwlHI0iIt/AhM+kiagtzCB5Uha0a+uRpWBjwhc=
+			WyQsuUaDDVjevYJxEWUNfEWHi3KAAeoz9/sKOAIIMmc=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -132,28 +132,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			L1kCmuwlHI0iIt/AhM+kiagtzCB5Uha0a+uRpWBjwhc=
+			WyQsuUaDDVjevYJxEWUNfEWHi3KAAeoz9/sKOAIIMmc=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/ka7Dg36w/CcBBHx4vp2R7bqFfQbt6dKaI64uwG8m9E=
+			jL/totiBJTEy2EWc1t9luiSbR0nbamuzGQzhd4/+JFU=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EVJ8EgNHFLKSF0uGQ1zDPH0cXy1X/hskSduZMv7BmME=
+			hjhxeY666q3RQR9RaLjtpFn6POlC1xaEHMH3ec/vI8U=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A/TwoZ5mRzmhSjfMJeM7FKZIHN+et+bd4Gm8hpKi5pQ=
+			Mj3CTBjB2or3GJu0Jmamyi+ahd4gS8eOyBi2Ow6RPtM=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -167,14 +167,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			A/TwoZ5mRzmhSjfMJeM7FKZIHN+et+bd4Gm8hpKi5pQ=
+			Mj3CTBjB2or3GJu0Jmamyi+ahd4gS8eOyBi2Ow6RPtM=
 			</data>
 		</dict>
 		<key>Modules/VmaxNativeHelper.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P/toCSceqp9tXHS8XFwvNNPzaYufS8dIPx1j91d38JY=
+			kpL2MBbs6fAYlbIrvh5WvWFEK3jWdp1I6Q57s+GpIlg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
